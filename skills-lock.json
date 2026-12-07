@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "web-search": {
+      "commit": "7d428d0d24983303e0e5e8be5101278511701aee",
+      "computedHash": "f055bf2f00177494716196261f605059303f72b36045f63089ab6bc9857c98c0",
+      "skillPath": "tools/llm/web-search/SKILL.md",
+      "source": "inference-sh/skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
